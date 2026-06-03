@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discount Calculator</title>
+    <style>
+        .dis{
+            background-color: lightcoral;
+            width: 30%;
+            text-align: center;
+            border-radius: 5px;
+        }
+        .dis button{
+            background-color: wheat;
+            border: 0;
+            border-radius: 2px;
+            padding: 9px 15px;
+            font-size:15px;
+            margin: 10px 15px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+     <div class="dis">
+        <h1>Discount Calculator</h1>
+
+    <input type="number" id="price" placeholder="Enter Price">
+    <br><br>
+
+    <input type="number" id="discount" placeholder="Enter Discount %">
+    <br><br>
+
+    <button onclick="calculate()">Calculate</button>
+
+     </div>
+    <h2 id="result"></h2>
+
+    <script>
+
+        function calculate(){
+
+            let price = document.getElementById("price").value;
+            let discount = document.getElementById("discount").value;
+
+            let finalPrice = price - (price * discount / 100);
+
+            document.getElementById("result").innerText =
+                "Final Price = " + finalPrice;
+
+        }
+
+    </script>
+
+    
+</body>
+</html>

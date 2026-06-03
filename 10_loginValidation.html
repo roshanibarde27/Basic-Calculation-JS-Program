@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>loginValidation</title>
+    <style>
+        .login{
+            background-color:rgba(165, 42, 42, 0.353);
+            width: 30%;
+            text-align: center;
+            border-radius: 5px;
+        }
+        .login button{
+            background-color: wheat;
+            border: 0;
+            border-radius: 2px;
+            padding: 9px 15px;
+            font-size:15px;
+            margin: 10px 15px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="login">
+         <h1>Login Validation</h1>
+
+    <input type="text" id="username" placeholder="Enter Username">
+    <br><br>
+
+    <input type="password" id="password" placeholder="Enter Password">
+    <br><br>
+
+    <button onclick="login()">Login</button>
+    </div>
+
+    <h2 id="result"></h2>
+
+    <script>
+
+        function login(){
+
+            let user = document.getElementById("username").value;
+            let pass = document.getElementById("password").value;
+
+            if(user == "rani" && pass == "1234"){
+                document.getElementById("result").innerText = "Login Successful";
+            }
+            else{
+                document.getElementById("result").innerText = "Invalid Credentials";
+            }
+
+        }
+
+    </script>
+
+    
+</body>
+</html>

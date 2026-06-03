@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Age Calculator</title>
+     <style>
+        body{
+            text-align: center;
+            margin-top: 80px;
+            font-family: Arial;
+        }
+
+        input{
+            padding: 10px;
+            font-size: 16px;
+        }
+
+        button{
+            padding: 10px 20px;
+            font-size: 16px;
+            margin-top: 10px;
+            cursor: pointer;
+        }
+    </style>
+
+</head>
+<body>
+      <h1>Age Calculator</h1>
+
+    <input type="number" id="birthYear" placeholder="Enter Birth Year">
+    <br><br>
+
+    <button onclick="calculateAge()">Calculate Age</button>
+
+    <h2 id="result"></h2>
+
+    <script>
+
+        function calculateAge(){
+
+            let birthYear = Number(document.getElementById("birthYear").value);
+
+            let currentYear = new Date().getFullYear();
+
+            let age = currentYear - birthYear;
+
+            document.getElementById("result").innerText = "Your Age is: " + age;
+
+        }
+
+    </script>
+
+    
+</body>
+</html>

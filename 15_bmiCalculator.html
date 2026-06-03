@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bmi Calculator</title>
+    
+ <style>
+        body{
+            text-align: center;
+            margin-top: 80px;
+            font-family: Arial;
+            background-color:lightgrey;
+        }
+
+        input{
+            padding: 10px;
+            font-size: 16px;
+            margin: 5px;
+        }
+
+        button{
+            padding: 10px 20px;
+            font-size: 16px;
+            margin-top: 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+      <h1>BMI Calculator</h1>
+
+    <input type="number" id="weight" placeholder="Weight (kg)">
+    <br>
+
+    <input type="number" id="height" placeholder="Height (cm)">
+    <br>
+
+    <button onclick="calculateBMI()">Calculate BMI</button>
+
+    <h2 id="result"></h2>
+
+    <script>
+
+        function calculateBMI(){
+
+            let weight = Number(document.getElementById("weight").value);
+            let height = Number(document.getElementById("height").value);
+
+            // cm to meter convert
+            height = height / 100;
+
+            let bmi = weight / (height * height);
+
+            document.getElementById("result").innerText =
+                "Your BMI is: " + bmi.toFixed(2);
+
+        }
+
+    </script>
+    
+</body>
+</html>

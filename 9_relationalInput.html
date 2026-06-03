@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relational Input</title>
+    <style>
+        .rela{
+            background-color: rgba(204, 170, 170, 0.382);
+            width: 30%;
+            text-align: center;
+            border-radius: 5px;
+            border: 2px solid black;
+        }
+        .rela button{
+            background-color:black;
+            border: 0;
+            color: wheat;
+            border-radius: 2px;
+            padding: 9px 15px;
+            font-size:15px;
+            margin: 10px 15px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="rela">
+         <h1>Age Check</h1>
+
+    <input type="number" id="age" placeholder="Enter Age">
+    <br><br>
+
+    <button onclick="check()">Check</button>
+    </div>
+
+    <h2 id="result"></h2>
+
+    <script>
+
+        function check(){
+
+            let age = Number(document.getElementById("age").value);
+
+            if(age >= 18){
+                document.getElementById("result").innerText = "You are Eligible";
+            }
+            else{
+                document.getElementById("result").innerText = "You are Not Eligible";
+            }
+
+        }
+
+    </script>
+
+    
+</body>
+</html>
